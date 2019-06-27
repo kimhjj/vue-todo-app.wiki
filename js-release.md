@@ -1,12 +1,12 @@
-# js 파일 배포판 만들기
+## js 파일 배포판 만들기
 
-## 빌드
+* 빌드
 ```
 npm run build
 ("vue-cli-service build")
 ```
 		
-## dist (distribute) 폴더 생성됨
+* dist (distribute) 폴더 생성됨
 ```
 /css
 /js
@@ -16,7 +16,7 @@ favicon.ico
 index.html
 ```
 		
-## webpack
+* webpack
 ```
 vue cli ?
 ```
