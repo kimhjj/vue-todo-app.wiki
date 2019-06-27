@@ -1,10 +1,10 @@
-# Vue Directive 실습
+## Vue Directive 실습
 
-## Tools
+* Tools
 https://jsbin.com
 
 
-## HTML
+* HTML
 ```
 <!DOCTYPE html>
 <html>
@@ -68,7 +68,7 @@ https://jsbin.com
 </html>
 ```
 
-## Script
+* Script
 ```
 var app = new Vue({
   el: '#app',
@@ -98,7 +98,7 @@ var app = new Vue({
 });
 ```
 
-## CSS
+* CSS
 ```
 h1 {
  font-size: 30px
